@@ -1,0 +1,54 @@
+{
+  "repo": "github-robot-issues-dataset",
+  "release": "v2026.12",
+  "files": [
+    {
+      "file": "github_robot_issues_full.parquet",
+      "rows": 10457480,
+      "bytes": 562316965,
+      "columns": [
+        {
+          "column": "repo",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "issue_number",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "title",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "body",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "state",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "comments_count",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "created_at",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "author",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "source",
+          "type": "VARCHAR"
+        },
+        {
+          "column": "url",
+          "type": "VARCHAR"
+        }
+      ],
+      "sample_rows": 1000
+    }
+  ]
+}
